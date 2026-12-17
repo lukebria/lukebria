@@ -1,14 +1,15 @@
 # Olá, eu sou Lucas Briamonte 👋
 
-Desenvolvedor com foco em backend · São Paulo, Brasil
+Desenvolvedor com foco em backend e arquitetura de software · São Paulo, Brasil
 
-Trabalho com Java, .NET e Node.js, do levantamento de requisitos e desenho de arquitetura à entrega em produção. Também uso IA no desenvolvimento de software, com agents e skills. Curso pós-graduação em Software Architecture na FIAP.
+Trabalho com Java, .NET, Node.js e TypeScript na construção de monolitos, microsserviços e BFFs, do levantamento de requisitos e desenho de arquitetura à entrega em produção e sustentação. Tenho grande conhecimento em bancos de dados, especialmente SQL Server. Também uso IA no desenvolvimento de software, com agents e skills. Curso pós-graduação em Software Architecture na FIAP.
 
 ## Tecnologias
 
 | Área | Tecnologias |
 |---|---|
 | Backend | Java, Spring, C#, .NET, Node.js, TypeScript, NestJS |
+| Arquitetura e práticas | HLD, LLD, Monolitos, Microsserviços, BFF, Saga Pattern, C4 Model, ADR, RFC, TDD, SDD |
 | Bancos de dados | SQL Server, Oracle, PostgreSQL, MongoDB, Cosmos DB |
 | Cloud e infraestrutura | Google Cloud, Azure Functions, Terraform |
 | Em projetos da pós | AWS, Kubernetes, Docker, GitHub Actions, New Relic |
